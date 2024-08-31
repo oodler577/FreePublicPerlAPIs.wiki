@@ -4,9 +4,9 @@ Help show how great Perl is for creating [Web API](https://www.freepublicapis.co
 
 [See Rules && Guidelines](https://github.com/oodler577/FreePublicPerlAPIs/blob/main/README.md)!
 
-OODLER has the final say in any disputes. Let's have some fun :-)!
+OODLER has the final say in any disputes. Let's have some fun :-)! (PS: you will [need a PAUSE account](https://pause.perl.org/pause/query?ACTION=request_id))
 
-| Claimed    | PAUSE Id | API Info                                     | Module Name                | Status | Completed |
+| Claimed    | [PAUSE Id](https://pause.perl.org/pause/query?ACTION=request_id) | API Info                                     | Module Name                | Status | Completed |
 |------------|----------|----------------------------------------------|----------------------------|--------|-----------|
 | 2024-08-28 | [OODLER](https://metacpan.org/author/OODLER)      | [kanyerest](https://www.freepublicapis.com/kanyerest)      | [Acme::Free::API::Ye](https://metacpan.org/pod/Acme::Free::API::Ye)  | Completed | 2024-08-28 |
 | 2024-08-29 | [OODLER](https://metacpan.org/author/OODLER)      | [chuck-norris-jokes-api](https://www.freepublicapis.com/chuck-norris-jokes-api)      | [Acme::Free::API::ChuckNorris](https://metacpan.org/pod/Acme::Free::API::ChuckNorris)  | Completed | 2024-08-29 |

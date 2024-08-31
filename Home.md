@@ -1,3 +1,69 @@
 # FreePublicPerlAPIs Registry
 
-1. 
+| Added      | PAUSE Id | API Info | Module Name | Status | Completed |
+|------------|----------|----------|-------------|--------|-----------|
+| YYYY-MM-DD | YOU      | Info     | Module 1    | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 2    | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 3    | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 4    | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 5    | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 6    | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 7    | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 8    | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 9    | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 10   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 11   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 12   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 13   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 14   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 15   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 16   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 17   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 18   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 19   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 20   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 21   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 22   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 23   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 24   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 25   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 26   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 27   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 28   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 29   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 30   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 31   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 32   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 33   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 34   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 35   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 36   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 37   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 38   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 39   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 40   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 41   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 42   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 43   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 44   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 45   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 46   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 47   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 48   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 49   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 50   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 51   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 52   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 53   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 54   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 55   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 56   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 57   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 58   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 59   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 60   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 61   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 62   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 63   | Pending|           |
+| YYYY-MM-DD | YOU      | Info     | Module 64   | Pending|           |
+

@@ -1,5 +1,7 @@
 # FreePublicPerlAPIs Registry
 
+[See Rules](https://github.com/oodler577/FreePublicPerlAPIs/blob/main/README.md)! OODLER has the final say in any disputes.
+
 | Claimed    | PAUSE Id | API Info                                     | Module Name                | Status | Completed |
 |------------|----------|----------------------------------------------|----------------------------|--------|-----------|
 | 2024-08-28 | [OODLER](https://metacpan.org/author/OODLER)      | [kanyerest](https://www.freepublicapis.com/kanyerest)      | [Acme::Free::API::Ye](https://metacpan.org/dist/Acme-Free-API-Ye)  | Completed | 2024-08-28 |

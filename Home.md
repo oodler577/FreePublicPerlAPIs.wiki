@@ -1,5 +1,7 @@
 # FreePublicPerlAPIs Registry
 
+Help show how great Perl is for creating [Web API](https://www.freepublicapis.com/) clients.
+
 [See Rules && Guidelines](https://github.com/oodler577/FreePublicPerlAPIs/blob/main/README.md)!
 
 OODLER has the final say in any disputes. Let's have some fun :-)!

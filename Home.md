@@ -8,9 +8,9 @@ OODLER has the final say in any disputes. Let's have some fun :-)!
 
 | Claimed    | PAUSE Id | API Info                                     | Module Name                | Status | Completed |
 |------------|----------|----------------------------------------------|----------------------------|--------|-----------|
-| 2024-08-28 | [OODLER](https://metacpan.org/author/OODLER)      | [kanyerest](https://www.freepublicapis.com/kanyerest)      | [Acme::Free::API::Ye](https://metacpan.org/pod/Acme-Free-API-Ye)  | Completed | 2024-08-28 |
+| 2024-08-28 | [OODLER](https://metacpan.org/author/OODLER)      | [kanyerest](https://www.freepublicapis.com/kanyerest)      | [Acme::Free::API::Ye](https://metacpan.org/pod/Acme::Free::API::Ye)  | Completed | 2024-08-28 |
 | 2024-08-29 | [OODLER](https://metacpan.org/author/OODLER)      | [chuck-norris-jokes-api](https://www.freepublicapis.com/chuck-norris-jokes-api)      | [Acme::Free::API::ChuckNorris](https://metacpan.org/pod/Acme-Free-API-ChuckNorris)  | Completed | 2024-08-29 |
-| 2024-08-30 | [OODLER](https://metacpan.org/author/OODLER)      | [reddit-stocks](https://www.freepublicapis.com/reddit-stocks)      | [Acme::Free::API::Stonks](https://metacpan.org/pod/Acme-Free-API-Stonks)  |  Completed | 2024-08-30 |
+| 2024-08-30 | [OODLER](https://metacpan.org/author/OODLER)      | [reddit-stocks](https://www.freepublicapis.com/reddit-stocks)      | [Acme::Free::API::Stonks](https://metacpan.org/pod/Acme::Free::API::Stonks)  |  Completed | 2024-08-30 |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 4  | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 5  | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 6  | Pending|           |

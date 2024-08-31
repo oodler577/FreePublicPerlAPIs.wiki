@@ -1,6 +1,6 @@
 # FreePublicPerlAPIs Registry
 
-[See Rules](https://github.com/oodler577/FreePublicPerlAPIs/blob/main/README.md)!
+[See Rules && Guidelines](https://github.com/oodler577/FreePublicPerlAPIs/blob/main/README.md)!
 
 OODLER has the final say in any disputes. Let's have some fun :-)!
 

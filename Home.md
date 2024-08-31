@@ -1,6 +1,6 @@
 # FreePublicPerlAPIs Registry
 
-Help show how great Perl is for creating [Web API](https://www.freepublicapis.com/) clients. You may see wisdom [here](https://www.perlmonks.org/?node_id=11161472) or [here](https://www.reddit.com/r/perl/comments/1f5e8jz/a_cordial_invitation_to_participate_in_growing/).
+Help show how great Perl is for creating [Web API](https://www.freepublicapis.com/) clients. You may seek wisdom [here](https://www.perlmonks.org/?node_id=11161472) or [here](https://www.reddit.com/r/perl/comments/1f5e8jz/a_cordial_invitation_to_participate_in_growing/).
 
 [See Rules && Guidelines](https://github.com/oodler577/FreePublicPerlAPIs/blob/main/README.md)!
 

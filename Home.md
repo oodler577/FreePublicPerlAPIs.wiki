@@ -1,6 +1,8 @@
 # FreePublicPerlAPIs Registry
 
-Help show how great Perl is for creating [Web API](https://www.freepublicapis.com/) clients. You may seek wisdom [here](https://www.perlmonks.org/?node_id=11161472) or [here](https://www.reddit.com/r/perl/comments/1f5e8jz/a_cordial_invitation_to_participate_in_growing/). As your modules are completed, I will update each API page at FPA to including your module under the "Project Showcase" - click on the FPA link for any completed module, and you will see what I mean.
+Help show how great Perl is for creating [Web API](https://www.freepublicapis.com/) clients. You may seek wisdom [here](https://www.perlmonks.org/?node_id=11161472) or [here](https://www.reddit.com/r/perl/comments/1f5e8jz/a_cordial_invitation_to_participate_in_growing/).
+
+**More fun**: _As your modules are completed, I will update each API page at FPA to including your module under the "Project Showcase" - click on the FPA link for any completed module, and you will see what I mean._
 
 [See Rules && Guidelines](https://github.com/oodler577/FreePublicPerlAPIs/blob/main/README.md)!
 

@@ -14,7 +14,7 @@ OODLER has the final say in any disputes. Let's have some fun :-)! (PS: you will
 | 2024-08-31 | [SANKO](https://metacpan.org/author/SANKO)      | [advice-slip-api](https://www.freepublicapis.com/advice-slip-api)      | Acme::Free::Advice::Slip  | Pending|           |
 | 2024-08-31 | [SANKO](https://metacpan.org/author/SANKO)      | [unsolicited-advice-api](https://www.freepublicapis.com/unsolicited-advice-api)   | Acme::Free::Advice::Unsolicited  | Pending|           |
 | 2024-09-01 | [CAVAC](https://metacpan.org/author/CAVAC)     | [ip-geolocation-api](https://www.freepublicapis.com/ip-geolocation-api) | [Acme::Free::API::Geodata::GeoIP](https://metacpan.org/pod/Acme::Free::API::Geodata::GeoIP)  | Completed | 2024-09-01
-| YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 7  | Pending|           |
+| 2024-09-03 | [OODLER](https://metacpan.org/author/OODLER)      | [dog-api](https://www.freepublicapis.com/dog-api)      | Acme::Free::Dog::API  | Pending|      
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 8  | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 9  | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 10 | Pending|           |

@@ -19,7 +19,7 @@ OODLER has the final say in any disputes. Let's have some fun :-)! (PS: you will
 | 2024-09-03 | [OODLER](https://metacpan.org/author/OODLER)      | [dog-api](https://www.freepublicapis.com/dog-api)      | Acme::Free::Dog::API  | [Pending](https://github.com/oodler577/p5-Acme-Free-Dog-API)|      
 | 2024-09-03 | [SANKO](https://metacpan.org/author/SANKO)      | [insult-api](https://www.freepublicapis.com/insult-api)   | Acme::Insult::Glax  | Completed | 2024-09-03 |
 | 2024-09-03 | [SANKO](https://metacpan.org/author/SANKO)      | [evil-insult-generator](https://www.freepublicapis.com/evil-insult-generator)   | Acme::Insult::Evil  | Completed | 2024-09-03 |
-| YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 10 | Pending|           |
+| 2024-09-03 | [OODLER](https://metacpan.org/author/OODLER)      | [api](https://www.freepublicapis.com/api/)      | Acme::Free::Public::APIs | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 11 | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 12 | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 13 | Pending|           |

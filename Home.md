@@ -16,7 +16,7 @@ OODLER has the final say in any disputes. Let's have some fun :-)! (PS: you will
 | 2024-08-31 | [SANKO](https://metacpan.org/author/SANKO)      | [advice-slip-api](https://www.freepublicapis.com/advice-slip-api)      | Acme::Free::Advice::Slip  | Pending|           |
 | 2024-08-31 | [SANKO](https://metacpan.org/author/SANKO)      | [unsolicited-advice-api](https://www.freepublicapis.com/unsolicited-advice-api)   | Acme::Free::Advice::Unsolicited  | Pending|           |
 | 2024-09-01 | [CAVAC](https://metacpan.org/author/CAVAC)     | [ip-geolocation-api](https://www.freepublicapis.com/ip-geolocation-api) | [Acme::Free::API::Geodata::GeoIP](https://metacpan.org/pod/Acme::Free::API::Geodata::GeoIP)  | Completed | 2024-09-01
-| 2024-09-03 | [OODLER](https://metacpan.org/author/OODLER)      | [dog-api](https://www.freepublicapis.com/dog-api)      | Acme::Free::Dog::API  | [Pending](https://github.com/oodler577/p5-Acme-Free-Dog-API)|      
+| 2024-09-03 | [OODLER](https://metacpan.org/author/OODLER)      | [dog-api](https://www.freepublicapis.com/dog-api)      | Acme::Free::Dog::API  | Completed | 2024-09-04      
 | 2024-09-03 | [SANKO](https://metacpan.org/author/SANKO)      | [insult-api](https://www.freepublicapis.com/insult-api)   | Acme::Insult::Glax  | Completed | 2024-09-03 |
 | 2024-09-03 | [SANKO](https://metacpan.org/author/SANKO)      | [evil-insult-generator](https://www.freepublicapis.com/evil-insult-generator)   | Acme::Insult::Evil  | Completed | 2024-09-03 |
 | 2024-09-03 | [OODLER](https://metacpan.org/author/OODLER)      | [api](https://www.freepublicapis.com/api/)      | Acme::Free::Public::APIs | Pending|           |

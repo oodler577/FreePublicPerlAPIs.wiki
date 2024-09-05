@@ -17,8 +17,8 @@ OODLER has the final say in any disputes. Let's have some fun :-)! (PS: you will
 | 2024-08-31 | [SANKO](https://metacpan.org/author/SANKO)      | [unsolicited-advice-api](https://www.freepublicapis.com/unsolicited-advice-api)   | [Acme::Free::Advice::Unsolicited](https://metacpan.org/release/SANKO/Acme-Free-Advice-Unsolicited-1.0)  | Completed? |           |
 | 2024-09-01 | [CAVAC](https://metacpan.org/author/CAVAC)     | [ip-geolocation-api](https://www.freepublicapis.com/ip-geolocation-api) | [Acme::Free::API::Geodata::GeoIP](https://metacpan.org/pod/Acme::Free::API::Geodata::GeoIP)  | Completed | 2024-09-01
 | 2024-09-03 | [OODLER](https://metacpan.org/author/OODLER)      | [dog-api](https://www.freepublicapis.com/dog-api)      | [Acme::Free::Dog::API](https://metacpan.org/pod/Acme::Free::Dog::API)  | Completed | 2024-09-04      
-| 2024-09-03 | [SANKO](https://metacpan.org/author/SANKO)      | [insult-api](https://www.freepublicapis.com/insult-api)   | Acme::Insult::Glax  | Completed | 2024-09-03 |
-| 2024-09-03 | [SANKO](https://metacpan.org/author/SANKO)      | [evil-insult-generator](https://www.freepublicapis.com/evil-insult-generator)   | Acme::Insult::Evil  | Completed | 2024-09-03 |
+| 2024-09-03 | [SANKO](https://metacpan.org/author/SANKO)      | [insult-api](https://www.freepublicapis.com/insult-api)   | [Acme::Insult::Glax](https://metacpan.org/release/SANKO/Acme-Insult-Glax-1.0)  | Completed? | 2024-09-03 |
+| 2024-09-03 | [SANKO](https://metacpan.org/author/SANKO)      | [evil-insult-generator](https://www.freepublicapis.com/evil-insult-generator)   | [Acme::Insult::Evil](https://metacpan.org/release/SANKO/Acme-Insult-Evil-1.0)  | Completed? | 2024-09-03 |
 | 2024-09-03 | [OODLER](https://metacpan.org/author/OODLER)      | [api](https://www.freepublicapis.com/api/)      | Acme::Free::Public::APIs | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 11 | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 12 | Pending|           |

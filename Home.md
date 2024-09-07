@@ -19,7 +19,7 @@ OODLER has the final say in any disputes. Let's have some fun :-)! (PS: you will
 | 2024-09-03 | [OODLER](https://metacpan.org/author/OODLER)      | [dog-api](https://www.freepublicapis.com/dog-api)      | [Acme::Free::Dog::API](https://metacpan.org/pod/Acme::Free::Dog::API)  | Completed | 2024-09-04      
 | 2024-09-03 | [SANKO](https://metacpan.org/author/SANKO)      | [insult-api](https://www.freepublicapis.com/insult-api)   | [Acme::Insult::Glax](https://metacpan.org/release/SANKO/Acme-Insult-Glax-1.0)  | Completed? | 2024-09-03 |
 | 2024-09-03 | [SANKO](https://metacpan.org/author/SANKO)      | [evil-insult-generator](https://www.freepublicapis.com/evil-insult-generator)   | [Acme::Insult::Evil](https://metacpan.org/release/SANKO/Acme-Insult-Evil-1.0)  | Completed? | 2024-09-03 |
-| 2024-09-03 | [OODLER](https://metacpan.org/author/OODLER)      | [api](https://www.freepublicapis.com/api/)      | Acme::Free::Public::APIs | [Completed](https://metacpan.org/pod/Acme::Free::Public::APIs)| 2024-09-06  |
+| 2024-09-03 | [OODLER](https://metacpan.org/author/OODLER)      | [api](https://www.freepublicapis.com/api/)      | [Acme::Free::Public::APIs](https://metacpan.org/pod/Acme::Free::Public::APIs) | Completed| 2024-09-06  |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 11 | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 12 | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 13 | Pending|           |

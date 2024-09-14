@@ -21,8 +21,8 @@ OODLER has the final say in any disputes. Let's have some fun :-)! (PS: you will
 | 2024-09-03 | [SANKO](https://metacpan.org/author/SANKO)      | [evil-insult-generator](https://www.freepublicapis.com/evil-insult-generator)   | [Acme::Insult::Evil](https://metacpan.org/release/SANKO/Acme-Insult-Evil-1.0)  | Completed? | 2024-09-03 |
 | 2024-09-03 | [OODLER](https://metacpan.org/author/OODLER)      | [api](https://www.freepublicapis.com/api/)      | [Acme::Free::Public::APIs](https://metacpan.org/pod/Acme::Free::Public::APIs) | Completed| 2024-09-06  |
 | 2024-09-06 | [OODLER](https://metacpan.org/author/OODLER)        | [keyval-api](https://www.freepublicapis.com/keyval-api)      | WebService::KeyVal| Pending|           |
-| 2024-09-07 | [HAX](https://metacpan.org/author/HAX)      | [ipify](https://www.freepublicapis.com/ipify-api)      | [Webservice::Ipify::API](https://metacpan.org/release/HAX/Webservice-Ipify-API-1.000/view/lib/Webservice/Ipify/API.pm) | Completed | 2024-09-08 |
-| 2024-09-08 | [HAX](https://metacpan.org/author/HAX)      | [internetDB](https://www.freepublicapis.com/internetdb-api)      | [Webservice::InternetDB::API](https://metacpan.org/release/HAX/Webservice-InternetDB-API-1.001/view/lib/Webservice/InternetDB/API.pm) | Completed| 2024-09-08 
+| 2024-09-07 | [HAX](https://metacpan.org/author/HAX)      | [ipify](https://www.freepublicapis.com/ipify-api)      | [Webservice::Ipify::API](https://metacpan.org/dist/Webservice-Ipify-API) | Completed | 2024-09-08 |
+| 2024-09-08 | [HAX](https://metacpan.org/author/HAX)      | [internetDB](https://www.freepublicapis.com/internetdb-api)      | [Webservice::InternetDB::API](https://metacpan.org/release/HAX/Webservice-InternetDB-API) | Completed| 2024-09-08 
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 14 | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 15 | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 16 | Pending|           |

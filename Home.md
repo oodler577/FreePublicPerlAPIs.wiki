@@ -25,7 +25,7 @@ OODLER has the final say in any disputes. Let's have some fun :-)! (PS: you will
 | 2024-09-08 | [HAX](https://metacpan.org/author/HAX)      | [internetDB](https://www.freepublicapis.com/internetdb-api)      | [Webservice::InternetDB::API](https://metacpan.org/dist/Webservice-InternetDB-API) | Completed| 2024-09-08 
 | 2024-09-15 | [HAX](https://metacpan.org/author/HAX)      | [cvedb-api](https://www.freepublicapis.com/cvedb-api)      | [Webservice::CVEDB::API](https://metacpan.org/dist/Webservice-CVEDB-API) | Completed | 2024-09-15          |
 | 2024-09-20 | [HAX](https://metacpan.org/author/HAX)      | [profanity-filter-api](https://www.freepublicapis.com/profanity-filter-api)      | [Webservice::Purgomalum::API](https://metacpan.org/dist/Webservice-Purgomalum-API) | Completed | 2024-09-20 |
-| 2024-09-23 | [OODLER](https://metacpan.org/author/OODLER) | [Info](https://www.freepublicapis.com/avatar/) | Acme::Free::API::Avatar| Pending|           |
+| YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 16 | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 17 | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 18 | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 19 | Pending|           |

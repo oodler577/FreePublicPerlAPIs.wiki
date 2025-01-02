@@ -26,7 +26,7 @@ OODLER has the final say in any disputes. Let's have some fun :-)! (PS: you will
 | 2024-09-15 | [HAX](https://metacpan.org/author/HAX)      | [cvedb-api](https://www.freepublicapis.com/cvedb-api)      | [Webservice::CVEDB::API](https://metacpan.org/dist/Webservice-CVEDB-API) | Completed | 2024-09-15          |
 | 2024-09-20 | [HAX](https://metacpan.org/author/HAX)      | [profanity-filter-api](https://www.freepublicapis.com/profanity-filter-api)      | [Webservice::Purgomalum::API](https://metacpan.org/dist/Webservice-Purgomalum-API) | Completed | 2024-09-20 |
 | 2024-12-31 | [OODLER](https://metacpan.org/author/OODLER)       | [the-rosary-api](https://www.freepublicapis.com/the-rosary-api)      | [Webservice::Rosary::API](https://metacpan.org/pod/Webservice::Rosary::API) | Completed | 2025-01-01   |
-| YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 17 | Pending|           |
+| 2025-01-01 | [OODLER](https://metacpan.org/author/OODLER)      | [church-calendar-api](https://www.freepublicapis.com/church-calendar-api)      | Calendarium::Romanum | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 18 | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 19 | Pending|           |
 | YYYY-MM-DD | YOU      | [Info](https://www.freepublicapis.com/)      | Acme::Free::API::Module 20 | Pending|           |
